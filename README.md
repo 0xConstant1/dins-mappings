@@ -3,11 +3,11 @@
 <!-- id-mapper:export-summary:start -->
 ## Latest export
 
-Updated **2026-12-10 19:57 UTC**. Each row maps an IMDb id to its TMDB, TVDB and TVMaze ids; provider columns count the rows that have that id.
+Updated **2026-12-11 02:05 UTC**. Each row maps an IMDb id to its TMDB, TVDB and TVMaze ids; provider columns count the rows that have that id.
 
 | File | Rows | TMDB | TVDB | TVMaze |
 |---|---:|---:|---:|---:|
-| [`movie_mappings.csv`](movie_mappings.csv) | 554,893 | 548,761 | 312,461 | — |
-| [`tv_mappings.csv`](tv_mappings.csv) | 133,379 | 112,368 | 103,564 | 48,569 |
-| **Total** | 688,272 | 661,129 | 416,025 | 48,569 |
+| [`movie_mappings.csv`](movie_mappings.csv) | 554,941 | 548,810 | 312,461 | — |
+| [`tv_mappings.csv`](tv_mappings.csv) | 133,394 | 112,382 | 103,567 | 48,575 |
+| **Total** | 688,335 | 661,192 | 416,028 | 48,575 |
 <!-- id-mapper:export-summary:end -->
